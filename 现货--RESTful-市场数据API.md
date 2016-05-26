@@ -1,6 +1,3 @@
-[create an anchor](#anchors-in-markdown)
-
-
 **注意：如果您对我们的实时市场交易数据更感兴趣，请参考我们最新版的websocket API和FIX API文档:**</br>
 
 * <a href="http://btcchina.org/websocket-api-market-data-documentation-en">http://btcchina.org/websocket-api-market-data-documentation-en</a></br>
