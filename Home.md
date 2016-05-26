@@ -1,1 +1,1 @@
-Welcome to the BTCC-Developer-Doc-ZH wiki!
+# BTCC开发者文档
